@@ -1,0 +1,62 @@
+# ============================================================
+# .gitignore for Electricity Consumption Prediction Project
+# ============================================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+
+# --- Virtual Environments ---
+venv/
+env/
+.env/
+.venv/
+
+# --- IDE / Editor Files ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- Data Files (large files, download separately) ---
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.zip
+data/processed/*.csv
+data/predictions/*.csv
+
+# --- Saved Models (large binary files) ---
+models/*.joblib
+models/*.pkl
+models/*.pickle
+
+# --- Reports (generated outputs) ---
+reports/figures/*.png
+reports/figures/*.jpg
+reports/*.csv
+
+# --- Dashboard Exports ---
+dashboard/*.csv
+dashboard/*.xlsx
+dashboard/*.pbix
+
+# --- Logs ---
+*.log
+
+# --- Environment Variables ---
+.env
+.env.local
